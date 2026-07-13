@@ -1,2 +1,1 @@
-﻿# Codeigniter
- 
+﻿# Codeignite
